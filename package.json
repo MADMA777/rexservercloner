@@ -1,0 +1,24 @@
+{
+  "name": "neuvi-discord-server-cloner",
+  "version": "2.0.0",
+  "description": "Neuvi: A refined Discord selfbot tool for cloning entire servers with channels, roles, and emojis.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "selfbot",
+    "server",
+    "clone",
+    "emoji"
+  ],
+  "author": "Neuvi",
+  "license": "MIT",
+  "dependencies": {
+    "debug": "^4.3.4",
+    "discord.js-selfbot-v13": "^3.7.0",
+    "dotenv": "^17.2.3"
+  }
+}
